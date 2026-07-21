@@ -1,0 +1,5 @@
+# Firebase Admin service account key — never commit real credentials
+seed/service-account.json
+
+# Node modules, if seed script deps get installed locally
+node_modules/

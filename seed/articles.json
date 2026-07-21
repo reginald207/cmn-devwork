@@ -1,0 +1,44 @@
+{
+  "future-of-terrestrial-signal": {
+    "type": "article",
+    "published": true,
+    "publishDate": "2026-07-15T09:00:00Z",
+    "category": "Broadcasting",
+    "title": "The Future of Terrestrial Signal in West Africa",
+    "excerpt": "As digital platforms grow, terrestrial broadcast still plays a critical role in reaching audiences across Ghana. Here's what's changing.",
+    "image": "/assets/images/news-terrestrial-signal.jpg",
+    "author": "David Okocha",
+    "authorRole": "Public Relations Manager",
+    "readTime": 4,
+    "leadParagraph": "Terrestrial broadcast remains the backbone of media reach in West Africa, even as digital platforms accelerate. Understanding how the two work together is key for brands planning their next campaign.",
+    "keyTakeaways": [
+      "Terrestrial TV and radio still reach audiences digital alone cannot.",
+      "Hybrid campaigns combining broadcast and digital outperform single-channel efforts.",
+      "Local market knowledge remains essential to effective media buying."
+    ],
+    "body": "Advertisers evaluating where to invest often assume digital-only strategies deliver the widest reach. In markets across Ghana and the wider region, terrestrial television and radio continue to reach households that digital platforms have not yet fully penetrated.\n\nCombining broadcast and digital channels in a single campaign consistently outperforms either channel alone, particularly for brands looking to build broad awareness before narrowing in on digital retargeting.\n\nFor brands planning their next campaign, the takeaway is straightforward: terrestrial signal isn't going away, it's becoming one part of a more integrated media strategy.",
+    "tags": ["Broadcasting", "Media Strategy", "Ghana"],
+    "relatedArticles": ["digital-first-brand-strategy"]
+  },
+  "digital-first-brand-strategy": {
+    "type": "article",
+    "published": true,
+    "publishDate": "2026-07-10T09:00:00Z",
+    "category": "Digital Strategy",
+    "title": "Building a Digital-First Brand Strategy in 2026",
+    "excerpt": "A practical look at how growing businesses in Ghana are structuring their marketing budgets across digital and traditional channels.",
+    "image": "/assets/images/news-digital-strategy.jpg",
+    "author": "Zara Bello",
+    "authorRole": "Marketing Strategist",
+    "readTime": 5,
+    "leadParagraph": "Businesses across Ghana are rethinking how they allocate marketing budgets, with digital channels taking a growing share of spend. But a digital-first approach doesn't mean digital-only.",
+    "keyTakeaways": [
+      "Digital budgets are growing, but broadcast still plays a role in most effective campaigns.",
+      "Audience data should guide channel selection, not assumptions.",
+      "Consistent measurement across channels is the biggest gap for most growing brands."
+    ],
+    "body": "As more businesses shift budget toward digital marketing, the brands seeing the strongest results are the ones treating digital as a layer within a broader strategy, not a replacement for it.\n\nAudience data increasingly drives channel decisions, helping teams identify where their customers actually spend time rather than relying on assumptions carried over from previous campaigns.\n\nThe biggest gap for growing brands remains measurement: without consistent tracking across every channel, it's difficult to know which investments are actually driving results.",
+    "tags": ["Digital Strategy", "Marketing", "Ghana"],
+    "relatedArticles": ["future-of-terrestrial-signal"]
+  }
+}
