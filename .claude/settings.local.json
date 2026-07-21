@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -sL -o hero_home.png \"https://www.figma.com/api/mcp/asset/9b7d3d86-f770-41b7-ad9b-e58e10a53baa\")",
+      "Bash(curl -sL -o hero_svcdetail.png \"https://www.figma.com/api/mcp/asset/0c1e2883-4e6a-4b57-8f3c-bdd6cd4faacc\")",
+      "Bash(curl -sL -o hero_contact.png \"https://www.figma.com/api/mcp/asset/446da656-6586-426b-ae2c-44ab9a71a5da\")",
+      "Bash(curl -sL -o leadership.png \"https://www.figma.com/api/mcp/asset/d4796bf3-5e43-49d6-b340-8373f56a52ba\")",
+      "Bash(curl -sL -o whychoose.png \"https://www.figma.com/api/mcp/asset/699f23dc-8acd-48c8-a9ec-26674290acc5\")",
+      "Bash(python -c ' *)"
+    ]
+  }
+}

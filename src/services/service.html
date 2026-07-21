@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Service Detail — Celestial Multimedia Network</title>
+  <meta name="description" content="Explore a Celestial Multimedia Network service in detail." />
+  <link rel="icon" href="/assets/images/cmn-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/main.css" />
+</head>
+<body>
+  <a class="visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a class="navbar__logo" href="/index.html">
+        <img src="/assets/images/cmn-logo.png" alt="Celestial Multimedia Network" />
+        <span>Celestial Multimedia</span>
+      </a>
+      <nav class="navbar__links" id="navLinks" aria-label="Primary">
+        <a class="nav-link" data-nav="/" href="/index.html">Home</a>
+        <a class="nav-link" data-nav="/services/" href="/services/index.html">Services</a>
+        <a class="nav-link" data-nav="/about.html" href="/about.html">About</a>
+        <a class="nav-link" data-nav="/portfolio.html" href="/portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="/news.html" href="/news.html">News</a>
+        <a class="nav-link" data-nav="/contact.html" href="/contact.html">Contact</a>
+      </nav>
+      <div class="navbar__actions">
+        <a class="nav-link navbar__login" href="/login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="/contact.html">Get In Touch</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Loading skeleton -->
+    <div id="service-loading" class="section">
+      <div class="container">
+        <div class="skeleton skeleton-text skeleton-line--60" style="height: 20px; margin-bottom: var(--space-5);"></div>
+        <div class="skeleton skeleton-text" style="height: 48px; max-width: 480px; margin-bottom: var(--space-6);"></div>
+        <div class="skeleton skeleton-card" style="height: 360px;"></div>
+      </div>
+    </div>
+
+    <!-- Content (populated by cms-loader.js:loadServicePage) -->
+    <div id="service-content" hidden>
+      <!-- a. Hero -->
+      <section class="hero hero--dark">
+        <div class="container hero__grid">
+          <div>
+            <span class="pill pill--on-dark" id="service-category-pill">Service Category</span>
+            <h1 id="service-title" class="heading-two-tone">Service Title</h1>
+            <p class="lede" id="service-description"></p>
+            <div class="hero__actions">
+              <a class="btn btn-outline-white" href="/contact.html" data-service-cta-link>Start a Project</a>
+              <a class="btn-text" style="color: var(--white);" href="#reach">View Network Map</a>
+            </div>
+          </div>
+          <div class="hero__media">
+            <img id="service-hero-image" src="/assets/images/service-placeholder.jpg" alt="" width="640" height="520" />
+          </div>
+        </div>
+      </section>
+
+      <!-- b. Features -->
+      <section class="section">
+        <div class="container split">
+          <div>
+            <h2 id="service-features-heading">Reliable Service for Every Need.</h2>
+            <p class="lede" id="service-body" style="margin-top: var(--space-5);"></p>
+            <div class="cluster" id="service-tags" style="margin-top: var(--space-5); flex-wrap: wrap;"></div>
+          </div>
+          <div class="grid grid-2" id="service-feature-cards"></div>
+        </div>
+      </section>
+
+      <!-- c. Workflow -->
+      <section class="section section-dark">
+        <div class="container">
+          <div class="section-header section-header--center">
+            <h2 style="color: var(--white);" id="service-workflow-heading">The Service Workflow</h2>
+            <p class="lede" id="service-workflow-subtitle"></p>
+          </div>
+          <div class="workflow-steps" id="service-workflow-steps"></div>
+        </div>
+      </section>
+
+      <!-- d. Reach / detail -->
+      <section class="section" id="reach">
+        <div class="container split">
+          <div class="rounded-media">
+            <img id="service-reach-image" src="/assets/images/service-placeholder.jpg" alt="" width="640" height="520" />
+          </div>
+          <div>
+            <h2 id="service-reach-title">Pan-African Hub, Global Reach.</h2>
+            <p class="lede" id="service-reach-body" style="margin-top: var(--space-5);"></p>
+            <ul class="bullet-list" id="service-reach-bullets"></ul>
+            <div class="stat-callout">
+              <p class="stat-callout__label"><svg class="icon"><use href="/assets/images/icons.svg#icon-satellite"></use></svg> Network Stat</p>
+              <p class="stat-callout__value"><span id="service-stat-value">—</span> <span id="service-stat-label"></span></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- e. CTA -->
+      <section class="section section-alt">
+        <div class="container" style="text-align: center; max-width: 640px;">
+          <h2>Ready to Scale Your Reach?</h2>
+          <p class="lede">Join hundreds of broadcasters who trust CMN for their mission-critical transmissions.</p>
+          <div class="hero__actions flex-center">
+            <a class="btn btn-primary" href="/contact.html" data-service-cta-link>Request a Quote</a>
+            <a class="btn btn-outline" href="/contact.html" data-service-cta-link>Speak to an Expert</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Error state -->
+    <div id="service-error" class="section state-message" hidden>
+      <p>This service is not available.</p>
+      <a class="btn btn-outline btn-sm" href="/services/index.html">Back to Services</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="footer__brand" href="/index.html">
+            <img src="/assets/images/cmn-logo.png" alt="" />
+            Celestial
+          </a>
+          <p class="footer__tagline">Connecting African audiences through superior signal strength and creative innovation.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Share on social media"><svg class="icon"><use href="/assets/images/icons.svg#icon-share"></use></svg></a>
+            <a href="#" aria-label="Visit our website"><svg class="icon"><use href="/assets/images/icons.svg#icon-globe"></use></svg></a>
+            <a href="#" aria-label="Watch our channel"><svg class="icon"><use href="/assets/images/icons.svg#icon-film"></use></svg></a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__heading">Quick Links</p>
+          <ul class="footer__links">
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/services/index.html">Services</a></li>
+            <li><a href="/news.html">Blog</a></li>
+            <li><a href="/contact.html">Contacts</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Support</p>
+          <ul class="footer__links">
+            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="/terms-of-service.html">Terms of Service</a></li>
+            <li><a href="/network-status.html">Network Status</a></li>
+            <li><a href="/portal.html">Portal</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Newsletter</p>
+          <p>Stay updated with the latest in West African media.</p>
+          <form class="footer__newsletter-form" data-newsletter-form>
+            <label class="visually-hidden" for="footer-newsletter-email">Email Address</label>
+            <input type="email" id="footer-newsletter-email" name="email" placeholder="Email Address" required aria-required="true" />
+            <button class="btn btn-primary btn-sm" type="submit" aria-label="Subscribe">
+              <svg class="icon"><use href="/assets/images/icons.svg#icon-send"></use></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-current-year></span> Celestial Multimedia Network. All rights reserved.</p>
+        <div class="footer__bottom-right">
+          <span>Designed with Excellence</span>
+          <span aria-hidden="true">&bull;</span>
+          <span>Broadcasting Everywhere</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/utils.js"></script>
+  <script type="module">
+    import { loadServicePage } from '/js/cms-loader.js';
+    loadServicePage();
+  </script>
+</body>
+</html>

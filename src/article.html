@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Article — Celestial Multimedia Network</title>
+  <meta name="description" content="A dispatch from the Celestial Multimedia Network newsroom." />
+  <link rel="icon" href="/assets/images/cmn-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/main.css" />
+</head>
+<body>
+  <a class="visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a class="navbar__logo" href="/index.html">
+        <img src="/assets/images/cmn-logo.png" alt="Celestial Multimedia Network" />
+        <span>Celestial Multimedia</span>
+      </a>
+      <nav class="navbar__links" id="navLinks" aria-label="Primary">
+        <a class="nav-link" data-nav="/" href="/index.html">Home</a>
+        <a class="nav-link" data-nav="/services/" href="/services/index.html">Services</a>
+        <a class="nav-link" data-nav="/about.html" href="/about.html">About</a>
+        <a class="nav-link" data-nav="/portfolio.html" href="/portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="/news.html" href="/news.html">News</a>
+        <a class="nav-link" data-nav="/contact.html" href="/contact.html">Contact</a>
+      </nav>
+      <div class="navbar__actions">
+        <a class="nav-link navbar__login" href="/login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="/contact.html">Get In Touch</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Loading skeleton -->
+    <div id="article-loading" class="section">
+      <div class="container" style="max-width: 760px;">
+        <div class="skeleton skeleton-text skeleton-line--60" style="height: 20px; margin-bottom: var(--space-5);"></div>
+        <div class="skeleton skeleton-text" style="height: 56px; margin-bottom: var(--space-6);"></div>
+        <div class="skeleton skeleton-card" style="height: 320px;"></div>
+      </div>
+    </div>
+
+    <!-- Content -->
+    <article id="article-content" hidden>
+      <header class="article-header container">
+        <span class="pill" id="article-category-pill">Featured Report</span>
+        <h1 id="article-title" style="margin-top: var(--space-5);">Article Title</h1>
+        <div class="byline-row">
+          <span><svg class="icon"><use href="/assets/images/icons.svg#icon-person"></use></svg><span id="article-author"></span></span>
+          <span class="divider" aria-hidden="true"></span>
+          <span><svg class="icon"><use href="/assets/images/icons.svg#icon-calendar"></use></svg><span id="article-date"></span></span>
+          <span class="divider" aria-hidden="true"></span>
+          <span><svg class="icon"><use href="/assets/images/icons.svg#icon-clock"></use></svg><span id="article-read-time"></span></span>
+        </div>
+      </header>
+
+      <div class="container article-layout">
+        <div class="article-main">
+          <p class="article-body drop-cap" id="article-lead"></p>
+
+          <div class="key-takeaways" id="article-key-takeaways-box">
+            <h2><svg class="icon"><use href="/assets/images/icons.svg#icon-bulb"></use></svg> Key Takeaways</h2>
+            <ul id="article-key-takeaways"></ul>
+          </div>
+
+          <div class="article-body" id="article-body"></div>
+
+          <div class="article-footer">
+            <div class="share-row">
+              <span class="share-row__label">SHARE DISPATCH:</span>
+              <a href="#" aria-label="Share"><svg class="icon"><use href="/assets/images/icons.svg#icon-share"></use></svg></a>
+              <a href="#" aria-label="Copy link"><svg class="icon"><use href="/assets/images/icons.svg#icon-link"></use></svg></a>
+            </div>
+            <div class="tags-row" id="article-tags"></div>
+          </div>
+        </div>
+
+        <aside class="article-sidebar">
+          <div class="insights-card">
+            <p class="eyebrow" style="color: var(--purple-300);">Knowledge Base</p>
+            <h3>Network Insights</h3>
+            <p>Access our exclusive deep-dive whitepapers on the West African multimedia landscape.</p>
+            <a class="btn btn-white btn-sm" href="/contact.html">View Whitepapers →</a>
+          </div>
+
+          <div>
+            <h3>Related Dispatches</h3>
+            <div class="related-dispatches-list" id="related-dispatches" style="margin-top: var(--space-4);"></div>
+          </div>
+
+          <div class="newsletter-card">
+            <h3>Network Pulse</h3>
+            <p>Stay connected to the signal. Monthly strategic dispatches delivered to your inbox.</p>
+            <form class="stack" style="gap: var(--space-3); margin-top: var(--space-4);">
+              <label class="visually-hidden" for="article-newsletter-email">Professional Email</label>
+              <input type="email" id="article-newsletter-email" placeholder="Professional Email" required aria-required="true" />
+              <button class="btn btn-primary btn-block" type="submit">Subscribe to Dispatch</button>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </article>
+
+    <!-- Error state -->
+    <div id="article-error" class="section state-message" hidden>
+      <p>Article not found.</p>
+      <a class="btn btn-outline btn-sm" href="/news.html">Back to News</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="footer__brand" href="/index.html">
+            <img src="/assets/images/cmn-logo.png" alt="" />
+            Celestial
+          </a>
+          <p class="footer__tagline">Connecting African audiences through superior signal strength and creative innovation.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Share on social media"><svg class="icon"><use href="/assets/images/icons.svg#icon-share"></use></svg></a>
+            <a href="#" aria-label="Visit our website"><svg class="icon"><use href="/assets/images/icons.svg#icon-globe"></use></svg></a>
+            <a href="#" aria-label="Watch our channel"><svg class="icon"><use href="/assets/images/icons.svg#icon-film"></use></svg></a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__heading">Quick Links</p>
+          <ul class="footer__links">
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/services/index.html">Services</a></li>
+            <li><a href="/news.html">Blog</a></li>
+            <li><a href="/contact.html">Contacts</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Support</p>
+          <ul class="footer__links">
+            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="/terms-of-service.html">Terms of Service</a></li>
+            <li><a href="/network-status.html">Network Status</a></li>
+            <li><a href="/portal.html">Portal</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Newsletter</p>
+          <p>Stay updated with the latest in West African media.</p>
+          <form class="footer__newsletter-form" data-newsletter-form>
+            <label class="visually-hidden" for="footer-newsletter-email">Email Address</label>
+            <input type="email" id="footer-newsletter-email" name="email" placeholder="Email Address" required aria-required="true" />
+            <button class="btn btn-primary btn-sm" type="submit" aria-label="Subscribe">
+              <svg class="icon"><use href="/assets/images/icons.svg#icon-send"></use></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-current-year></span> Celestial Multimedia Network. All rights reserved.</p>
+        <div class="footer__bottom-right">
+          <span>Designed with Excellence</span>
+          <span aria-hidden="true">&bull;</span>
+          <span>Broadcasting Everywhere</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/utils.js"></script>
+  <script type="module">
+    import { loadArticle } from '/js/cms-loader.js';
+    loadArticle();
+  </script>
+</body>
+</html>

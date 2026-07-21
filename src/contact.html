@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — Celestial Multimedia Network</title>
+  <meta name="description" content="Whether you're looking to scale your network infrastructure or broadcast a narrative that moves the world, our engineers and creatives are ready to connect." />
+  <link rel="icon" href="/assets/images/cmn-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/main.css" />
+</head>
+<body>
+  <a class="visually-hidden" href="#main-content">Skip to main content</a>
+
+  <header class="navbar">
+    <div class="container navbar__inner">
+      <a class="navbar__logo" href="/index.html">
+        <img src="/assets/images/cmn-logo.png" alt="Celestial Multimedia Network" />
+        <span>Celestial Multimedia</span>
+      </a>
+      <nav class="navbar__links" id="navLinks" aria-label="Primary">
+        <a class="nav-link" data-nav="/" href="/index.html">Home</a>
+        <a class="nav-link" data-nav="/services/" href="/services/index.html">Services</a>
+        <a class="nav-link" data-nav="/about.html" href="/about.html">About</a>
+        <a class="nav-link" data-nav="/portfolio.html" href="/portfolio.html">Portfolio</a>
+        <a class="nav-link" data-nav="/news.html" href="/news.html">News</a>
+        <a class="nav-link" data-nav="/contact.html" href="/contact.html">Contact</a>
+      </nav>
+      <div class="navbar__actions">
+        <a class="nav-link navbar__login" href="/login.html">Login</a>
+        <a class="btn btn-primary btn-sm" href="/contact.html">Get In Touch</a>
+        <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Page header -->
+    <section class="hero" style="padding-bottom: var(--space-6);">
+      <div class="container" style="max-width: 760px;">
+        <span class="pill">Connect With Us</span>
+        <h1>Let's Transmit Your Vision Globally</h1>
+        <p class="lede">Whether you're looking to scale your network infrastructure or broadcast a narrative that moves the world, our engineers and creatives are ready to connect.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 0;">
+      <div class="container contact-layout">
+        <!-- Left column: form / success / error states -->
+        <div>
+          <div class="form-card" id="contact-section">
+            <h3>Send an Inquiry</h3>
+            <form id="contact-form" novalidate>
+              <div class="field-row">
+                <div class="field">
+                  <label for="contact-name">Full Name</label>
+                  <input type="text" id="contact-name" name="name" placeholder="John Doe" required aria-required="true" />
+                  <span class="field-error" data-error-for="contact-name" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="contact-email">Email Address</label>
+                  <input type="email" id="contact-email" name="email" placeholder="john@example.com" required aria-required="true" />
+                  <span class="field-error" data-error-for="contact-email" role="alert"></span>
+                </div>
+              </div>
+              <div class="field">
+                <label for="contact-service">Service Area</label>
+                <select id="contact-service" name="service" required aria-required="true">
+                  <option value="">Select a service area</option>
+                  <option value="Broadcasting & Streaming">Broadcasting &amp; Streaming</option>
+                  <option value="Digital Marketing">Digital Marketing</option>
+                  <option value="Public Relations">Public Relations</option>
+                  <option value="Event Management">Event Management</option>
+                  <option value="Content Creation">Content Creation</option>
+                  <option value="Communications Strategy">Communications Strategy</option>
+                  <option value="Other">Other</option>
+                </select>
+                <span class="field-error" data-error-for="contact-service" role="alert"></span>
+              </div>
+              <div class="field">
+                <label for="contact-message">Message</label>
+                <textarea id="contact-message" name="message" placeholder="How can we help you reach your celestial potential?" required aria-required="true"></textarea>
+                <span class="field-error" data-error-for="contact-message" role="alert"></span>
+              </div>
+              <div class="field">
+                <label class="checkbox-field" for="contact-consent">
+                  <input type="checkbox" id="contact-consent" name="consent" required aria-required="true" />
+                  <span>I agree to the <a href="/privacy-policy.html">Privacy Policy</a> and consent to receiving communication regarding my inquiry.</span>
+                </label>
+                <span class="field-error" data-error-for="contact-consent" role="alert"></span>
+              </div>
+              <button class="btn btn-primary btn-block" type="submit">Broadcast Inquiry</button>
+            </form>
+          </div>
+
+          <div class="form-card state-panel" id="success-section" hidden>
+            <div class="state-icon-circle">
+              <svg class="icon-lg"><use href="/assets/images/icons.svg#icon-check-lg"></use></svg>
+            </div>
+            <h3>Transmission Received</h3>
+            <p>Your vision has been successfully transmitted to our team. An engineer or creative strategist will review your inquiry and reach out within 24 hours.</p>
+            <div class="hero__actions">
+              <button class="btn btn-primary" type="button" id="send-again-btn">Send Message again</button>
+              <a class="btn btn-outline" href="/index.html">Return Home</a>
+            </div>
+          </div>
+
+          <div class="form-card state-panel" id="error-section" hidden role="alert">
+            <div class="state-icon-circle state-icon-circle--error">
+              <svg class="icon-lg"><use href="/assets/images/icons.svg#icon-alert"></use></svg>
+            </div>
+            <h3>Transmission Interrupted</h3>
+            <p>We encountered a temporary technical glitch while sending your message. Please try again, or use the direct contact details provided to reach us manually.</p>
+            <div class="hero__actions">
+              <button class="btn btn-primary" type="button" id="try-again-btn">Try Again</button>
+              <a class="btn btn-outline" href="/index.html">Return Home</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right column: sidebar -->
+        <div class="contact-sidebar">
+          <div class="direct-contact-card">
+            <h3>Direct Contact</h3>
+            <div class="contact-info-row">
+              <div class="contact-info-row__icon"><svg class="icon"><use href="/assets/images/icons.svg#icon-map-pin"></use></svg></div>
+              <div>
+                <p class="contact-info-row__label">Global Headquarters</p>
+                <p>Celestial Plaza, 42 Signal Boulevard<br />Accra, Ghana</p>
+              </div>
+            </div>
+            <div class="contact-info-row">
+              <div class="contact-info-row__icon"><svg class="icon"><use href="/assets/images/icons.svg#icon-phone"></use></svg></div>
+              <div>
+                <p class="contact-info-row__label">Phone Connectivity</p>
+                <p>+233 (0) 555 0102 333<br />Mon - Fri, 8:00 - 18:00 GMT</p>
+              </div>
+            </div>
+            <div class="contact-info-row">
+              <div class="contact-info-row__icon"><svg class="icon"><use href="/assets/images/icons.svg#icon-mail"></use></svg></div>
+              <div>
+                <p class="contact-info-row__label">Digital Mail</p>
+                <p>hello@celestialmultimedia.com<br />General inquiries</p>
+              </div>
+            </div>
+            <div class="contact-social">
+              <a href="#" aria-label="Share on social media"><svg class="icon"><use href="/assets/images/icons.svg#icon-share"></use></svg></a>
+              <a href="#" aria-label="Visit our website"><svg class="icon"><use href="/assets/images/icons.svg#icon-globe"></use></svg></a>
+              <a href="#" aria-label="Watch our channel"><svg class="icon"><use href="/assets/images/icons.svg#icon-film"></use></svg></a>
+            </div>
+          </div>
+
+          <div class="location-card">
+            <img src="/assets/images/contact-location.jpg" alt="Celestial Plaza tower in Accra at night" width="500" height="375" />
+            <a class="btn btn-white btn-sm location-card__directions" href="https://maps.google.com/?q=Accra+Ghana" target="_blank" rel="noopener">
+              <svg class="icon"><use href="/assets/images/icons.svg#icon-directions"></use></svg>
+              Get Directions
+            </a>
+            <div class="location-card__caption">
+              <strong>Visit Our Hub</strong>
+              <span>Celestial Plaza, Signal Boulevard</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section section-soft">
+      <div class="container" style="max-width: 800px;">
+        <div class="section-header section-header--center">
+          <h2>Common Transmissions</h2>
+          <p class="lede">Quick answers to frequently asked questions about our network services.</p>
+        </div>
+        <div class="accordion">
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span>What is the typical lead time for a new broadcast project?</span>
+              <svg class="icon chevron"><use href="/assets/images/icons.svg#icon-chevron-down"></use></svg>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>Most engagements begin discovery within one week, with a full broadcast plan and timeline ready two to three weeks after kickoff, depending on the scope of infrastructure involved.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span>Do you offer 24/7 technical support for infrastructure clients?</span>
+              <svg class="icon chevron"><use href="/assets/images/icons.svg#icon-chevron-down"></use></svg>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>Yes. Clients on our infrastructure and satellite uplink packages are backed by a round-the-clock Network Operations Center monitoring every signal in real time.</p>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false">
+              <span>Can Celestial handle cross-continental broadcasting events?</span>
+              <svg class="icon chevron"><use href="/assets/images/icons.svg#icon-chevron-down"></use></svg>
+            </button>
+            <div class="accordion-panel">
+              <div class="accordion-panel__inner">
+                <p>Absolutely — our Pan-African hub offers direct connectivity to major satellite constellations with footprint coverage spanning the Atlantic and Indian Oceans for true global reach.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="footer__brand" href="/index.html">
+            <img src="/assets/images/cmn-logo.png" alt="" />
+            Celestial
+          </a>
+          <p class="footer__tagline">Connecting African audiences through superior signal strength and creative innovation.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Share on social media"><svg class="icon"><use href="/assets/images/icons.svg#icon-share"></use></svg></a>
+            <a href="#" aria-label="Visit our website"><svg class="icon"><use href="/assets/images/icons.svg#icon-globe"></use></svg></a>
+            <a href="#" aria-label="Watch our channel"><svg class="icon"><use href="/assets/images/icons.svg#icon-film"></use></svg></a>
+          </div>
+        </div>
+        <div>
+          <p class="footer__heading">Quick Links</p>
+          <ul class="footer__links">
+            <li><a href="/index.html">Home</a></li>
+            <li><a href="/about.html">About</a></li>
+            <li><a href="/services/index.html">Services</a></li>
+            <li><a href="/news.html">Blog</a></li>
+            <li><a href="/contact.html">Contacts</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Support</p>
+          <ul class="footer__links">
+            <li><a href="/privacy-policy.html">Privacy Policy</a></li>
+            <li><a href="/terms-of-service.html">Terms of Service</a></li>
+            <li><a href="/network-status.html">Network Status</a></li>
+            <li><a href="/portal.html">Portal</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer__heading">Newsletter</p>
+          <p>Stay updated with the latest in West African media.</p>
+          <form class="footer__newsletter-form" data-newsletter-form>
+            <label class="visually-hidden" for="footer-newsletter-email">Email Address</label>
+            <input type="email" id="footer-newsletter-email" name="email" placeholder="Email Address" required aria-required="true" />
+            <button class="btn btn-primary btn-sm" type="submit" aria-label="Subscribe">
+              <svg class="icon"><use href="/assets/images/icons.svg#icon-send"></use></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span data-current-year></span> Celestial Multimedia Network. All rights reserved.</p>
+        <div class="footer__bottom-right">
+          <span>Designed with Excellence</span>
+          <span aria-hidden="true">&bull;</span>
+          <span>Broadcasting Everywhere</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/utils.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script type="module" src="/js/contact-form.js"></script>
+</body>
+</html>
