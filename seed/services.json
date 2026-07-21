@@ -1,0 +1,226 @@
+{
+  "satellite-uplink": {
+    "type": "service",
+    "published": true,
+    "order": 1,
+    "category": "Broadcasting",
+    "icon": "satellite",
+    "name": "Satellite Uplink Solutions",
+    "shortDescription": "Direct-to-satellite broadcast connectivity for TV and radio partners across West Africa.",
+    "description": "Reliable, high-fidelity satellite uplink infrastructure connecting your broadcast signal to audiences across the continent.",
+    "image": "/assets/images/service-satellite.jpg",
+    "body": "Our satellite uplink service gives broadcasters direct access to prime transponder capacity, with redundant signal paths and round-the-clock monitoring from our Network Operations Center.",
+    "benefits": [
+      { "title": "24/7 NOC Monitoring", "description": "Every signal watched in real time by our operations team.", "icon": "satellite" },
+      { "title": "Redundant Signal Paths", "description": "Automatic failover keeps your broadcast on air.", "icon": "briefcase" },
+      { "title": "Pan-African Footprint", "description": "Coverage spanning the Atlantic and Indian Ocean regions.", "icon": "chart" },
+      { "title": "Rapid Deployment", "description": "New uplink channels activated within days, not weeks.", "icon": "calendar" }
+    ],
+    "workflow": [
+      { "title": "Signal Assessment", "description": "We evaluate your source signal and required coverage area." },
+      { "title": "Transponder Allocation", "description": "Capacity reserved on the appropriate satellite for your footprint." },
+      { "title": "Uplink Testing", "description": "End-to-end signal testing before going live." },
+      { "title": "Live Monitoring", "description": "Continuous NOC oversight once you're broadcasting." }
+    ],
+    "reachTitle": "Pan-African Hub, Global Reach.",
+    "reachBody": "Our uplink facility connects to major satellite constellations, giving partners footprint coverage across West, Central, and East Africa.",
+    "reachImage": "/assets/images/service-satellite-reach.jpg",
+    "reachBullets": [
+      { "title": "Multi-satellite access", "description": "Redundancy across more than one orbital slot." },
+      { "title": "Local ground support", "description": "On-site engineers in Accra for rapid response." }
+    ],
+    "stat": { "value": "15+", "label": "Media Partnerships" }
+  },
+  "digital-marketing": {
+    "type": "service",
+    "published": true,
+    "order": 2,
+    "category": "Digital Strategy",
+    "icon": "chart",
+    "name": "Digital Marketing",
+    "shortDescription": "Data-driven campaigns across search, social, and display to grow your audience online.",
+    "description": "Full-funnel digital marketing built around measurable growth, from awareness to conversion.",
+    "image": "/assets/images/service-digital-marketing.jpg",
+    "body": "We plan, launch, and optimize digital campaigns across the channels that matter most to your audience, backed by real-time analytics and continuous optimization.",
+    "benefits": [
+      { "title": "Real-Time Analytics", "description": "Every campaign tracked and optimized for ROI.", "icon": "chart" },
+      { "title": "Audience Targeting", "description": "Precision targeting based on real customer data.", "icon": "strategy" },
+      { "title": "Creative Testing", "description": "A/B tested creative to maximize engagement.", "icon": "megaphone" },
+      { "title": "Monthly Reporting", "description": "Clear, jargon-free performance reports.", "icon": "briefcase" }
+    ],
+    "workflow": [
+      { "title": "Discovery", "description": "Understanding your business goals and target audience." },
+      { "title": "Campaign Strategy", "description": "Channel selection and budget planning." },
+      { "title": "Launch & Optimize", "description": "Continuous testing and refinement of live campaigns." },
+      { "title": "Report & Scale", "description": "Monthly reporting and scaling what works." }
+    ],
+    "reachTitle": "Built for Ghanaian and West African Audiences.",
+    "reachBody": "We combine global best practice with local market knowledge to reach the audiences that matter to your business.",
+    "reachImage": "/assets/images/service-digital-marketing-reach.jpg",
+    "reachBullets": [
+      { "title": "Local market expertise", "description": "Campaigns tuned for Ghanaian consumer behavior." },
+      { "title": "Multi-platform reach", "description": "Search, social, and display in one strategy." }
+    ],
+    "stat": { "value": "50+", "label": "Business Clients" }
+  },
+  "public-relations": {
+    "type": "service",
+    "published": true,
+    "order": 3,
+    "category": "Digital Strategy",
+    "icon": "briefcase",
+    "name": "Public Relations",
+    "shortDescription": "Strategic media relations and reputation management to build lasting brand trust.",
+    "description": "We help brands earn coverage, manage reputation, and communicate with clarity during both growth and crisis.",
+    "image": "/assets/images/service-pr.jpg",
+    "body": "From press releases to crisis communications, our PR team builds and protects your brand's reputation across traditional and digital media.",
+    "benefits": [
+      { "title": "Media Relationships", "description": "Direct contacts across Ghana's leading outlets.", "icon": "megaphone" },
+      { "title": "Crisis Communications", "description": "Rapid-response support when it matters most.", "icon": "strategy" },
+      { "title": "Press Release Writing", "description": "Professionally crafted announcements.", "icon": "briefcase" },
+      { "title": "Reputation Monitoring", "description": "Ongoing tracking of brand sentiment.", "icon": "chart" }
+    ],
+    "workflow": [
+      { "title": "Brand Audit", "description": "Assessing current reputation and media presence." },
+      { "title": "Strategy & Messaging", "description": "Defining key messages and target outlets." },
+      { "title": "Outreach & Placement", "description": "Securing coverage with relevant media." },
+      { "title": "Monitor & Respond", "description": "Ongoing sentiment tracking and response." }
+    ],
+    "reachTitle": "Trusted Voices, Wide Reach.",
+    "reachBody": "Our relationships span print, broadcast, and digital media across Ghana and the wider region.",
+    "reachImage": "/assets/images/service-pr-reach.jpg",
+    "reachBullets": [
+      { "title": "Established media contacts", "description": "Relationships built over years of collaboration." },
+      { "title": "Crisis-ready team", "description": "Available around the clock when needed." }
+    ],
+    "stat": { "value": "98%", "label": "Client Satisfaction" }
+  },
+  "event-management": {
+    "type": "service",
+    "published": true,
+    "order": 4,
+    "category": "Production",
+    "icon": "calendar",
+    "name": "Event Management",
+    "shortDescription": "End-to-end planning and execution for brand activations, launches, and corporate events.",
+    "description": "From concept to closing night, we plan and execute events that leave a lasting impression.",
+    "image": "/assets/images/service-events.jpg",
+    "body": "Our event team manages every detail, venue, logistics, vendors, and on-the-day production, so your brand moment goes off without a hitch.",
+    "benefits": [
+      { "title": "Full Event Production", "description": "Staging, sound, and lighting handled end to end.", "icon": "film" },
+      { "title": "Vendor Management", "description": "Trusted partners across catering, venues, and logistics.", "icon": "briefcase" },
+      { "title": "Brand Activation", "description": "Immersive experiences that connect audiences to your brand.", "icon": "strategy" },
+      { "title": "On-Site Coordination", "description": "A dedicated team managing every moment live.", "icon": "calendar" }
+    ],
+    "workflow": [
+      { "title": "Concept & Planning", "description": "Defining the vision, budget, and timeline." },
+      { "title": "Vendor Coordination", "description": "Securing venues, catering, and production partners." },
+      { "title": "Production & Rehearsal", "description": "Final run-throughs before the event." },
+      { "title": "Live Execution", "description": "On-site coordination from start to finish." }
+    ],
+    "reachTitle": "Events That Move Audiences.",
+    "reachBody": "From intimate launches to large-scale activations, our team delivers experiences that resonate.",
+    "reachImage": "/assets/images/service-events-reach.jpg",
+    "reachBullets": [
+      { "title": "Trusted vendor network", "description": "Reliable partners across Accra and beyond." },
+      { "title": "Full production capability", "description": "Staging, sound, and lighting in-house." }
+    ],
+    "stat": { "value": "100+", "label": "Successful Campaigns" }
+  },
+  "content-creation": {
+    "type": "service",
+    "published": true,
+    "order": 5,
+    "category": "Production",
+    "icon": "film",
+    "name": "Content Creation",
+    "shortDescription": "Photography, videography, and creative production tailored to your brand story.",
+    "description": "High-quality visual and written content that captures attention and communicates your brand story.",
+    "image": "/assets/images/service-content.jpg",
+    "body": "Our in-house creative team produces photography, video, and copy that's built to perform across every platform your audience uses.",
+    "benefits": [
+      { "title": "Video Production", "description": "From concept to final cut, fully in-house.", "icon": "film" },
+      { "title": "Photography", "description": "Product, event, and brand photography.", "icon": "briefcase" },
+      { "title": "Copywriting", "description": "On-brand copy across every format.", "icon": "megaphone" },
+      { "title": "Platform Optimization", "description": "Content tailored for each channel's format.", "icon": "chart" }
+    ],
+    "workflow": [
+      { "title": "Creative Brief", "description": "Aligning on tone, goals, and deliverables." },
+      { "title": "Production", "description": "Shooting and producing the content." },
+      { "title": "Edit & Refine", "description": "Post-production and revisions." },
+      { "title": "Delivery", "description": "Final assets delivered in platform-ready formats." }
+    ],
+    "reachTitle": "Stories Built to Travel.",
+    "reachBody": "Content designed to perform across broadcast, social, and digital platforms alike.",
+    "reachImage": "/assets/images/service-content-reach.jpg",
+    "reachBullets": [
+      { "title": "In-house creative team", "description": "No outsourcing, full creative control." },
+      { "title": "Multi-format delivery", "description": "Assets ready for every channel." }
+    ],
+    "stat": { "value": "200+", "label": "Campaigns Produced" }
+  },
+  "communications-strategy": {
+    "type": "service",
+    "published": true,
+    "order": 6,
+    "category": "Digital Strategy",
+    "icon": "strategy",
+    "name": "Communications Strategy",
+    "shortDescription": "Integrated communications planning that aligns every channel around one clear message.",
+    "description": "A unified communications strategy connecting your marketing, PR, and digital efforts around one clear narrative.",
+    "image": "/assets/images/service-comms-strategy.jpg",
+    "body": "We build integrated communications plans that align messaging across advertising, PR, and digital channels, so your brand speaks with one clear voice.",
+    "benefits": [
+      { "title": "Message Architecture", "description": "One clear narrative across every channel.", "icon": "strategy" },
+      { "title": "Channel Planning", "description": "The right mix of media for your audience.", "icon": "chart" },
+      { "title": "Stakeholder Alignment", "description": "Internal and external messaging in sync.", "icon": "briefcase" },
+      { "title": "Ongoing Consultation", "description": "Dedicated strategic support as you grow.", "icon": "megaphone" }
+    ],
+    "workflow": [
+      { "title": "Discovery", "description": "Understanding your business and communication goals." },
+      { "title": "Strategy Development", "description": "Building the message architecture and channel plan." },
+      { "title": "Rollout", "description": "Coordinated launch across all channels." },
+      { "title": "Review & Refine", "description": "Ongoing measurement and adjustment." }
+    ],
+    "reachTitle": "One Voice, Every Channel.",
+    "reachBody": "We keep your message consistent whether a customer meets your brand on air, online, or in person.",
+    "reachImage": "/assets/images/service-comms-strategy-reach.jpg",
+    "reachBullets": [
+      { "title": "Cross-channel consistency", "description": "One narrative across every touchpoint." },
+      { "title": "Dedicated strategist", "description": "A single point of contact for your account." }
+    ],
+    "stat": { "value": "50+", "label": "Business Clients" }
+  },
+  "broadcast-advertising": {
+    "type": "service",
+    "published": true,
+    "order": 7,
+    "category": "Broadcasting",
+    "icon": "tv",
+    "name": "Broadcast Advertising",
+    "shortDescription": "Premium TV and radio ad placements across Ghana's leading media partners.",
+    "description": "Access to prime TV and radio advertising slots across our exclusive network of media partners.",
+    "image": "/assets/images/service-broadcast-ads.jpg",
+    "body": "We negotiate and place broadcast advertising across television and radio, giving your brand access to prime slots that reach the widest possible audience.",
+    "benefits": [
+      { "title": "Prime Slot Access", "description": "Exclusive inventory across TV and radio.", "icon": "tv" },
+      { "title": "Media Buying Expertise", "description": "Negotiated rates through established partnerships.", "icon": "briefcase" },
+      { "title": "Campaign Scheduling", "description": "Optimized timing for maximum reach.", "icon": "calendar" },
+      { "title": "Performance Tracking", "description": "Reach and frequency reporting on every campaign.", "icon": "chart" }
+    ],
+    "workflow": [
+      { "title": "Media Planning", "description": "Selecting the right channels and time slots." },
+      { "title": "Rate Negotiation", "description": "Securing the best available rates for your budget." },
+      { "title": "Placement", "description": "Scheduling and confirming all ad placements." },
+      { "title": "Reporting", "description": "Post-campaign reach and frequency reporting." }
+    ],
+    "reachTitle": "Prime Placement, Proven Reach.",
+    "reachBody": "Our media partnerships give clients access to advertising inventory that's difficult to secure independently.",
+    "reachImage": "/assets/images/service-broadcast-ads-reach.jpg",
+    "reachBullets": [
+      { "title": "Exclusive partner rates", "description": "Access to inventory at preferred pricing." },
+      { "title": "Full-service buying", "description": "From negotiation to placement, fully managed." }
+    ],
+    "stat": { "value": "15+", "label": "Media Partnerships" }
+  }
+}
