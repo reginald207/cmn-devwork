@@ -1,11 +1,14 @@
 // Handles validation, Firestore submission, EmailJS notification, and the
 // 3-way state switch (form / success / error) on contact.html.
-import { db, EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, EMAILJS_PUBLIC_KEY } from './firebase-config.js';
+import { db, auth, EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, EMAILJS_PUBLIC_KEY } from './firebase-config.js';
 import {
   collection,
   addDoc,
   serverTimestamp,
 } from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore.js';
+import {
+  signInAnonymously,
+} from 'https://www.gstatic.com/firebasejs/10.12.2/firebase-auth.js';
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 
@@ -102,7 +105,10 @@ function initContactForm() {
       timestamp: serverTimestamp(),
     };
 
-    try {
+try {
+      if (!auth.currentUser) {
+        await signInAnonymously(auth);
+      }
       await addDoc(collection(db, 'contacts'), payload);
       await sendAdminNotification(payload);
       showSection('success-section');
